@@ -13,18 +13,18 @@ const sorpresas = {
     2: {
         titulo: "Día 2 ✨",
         foto: "fotos/foto2.jpg",
-        mensaje: "Me encanta compartir momentos con vos."
+        mensaje: "Me encanta compartir momentos con vos y espero que sea asi para siempre papita "
     },
     3: {
         titulo: "Día 3 💕",
         foto: "fotos/foto3.jpg",
-        mensaje: "Cada día que pasa me gusta más construir cosas juntos."
+        mensaje: "Cada día que pasa me gustas mas ,pasa una linda tarde con tu madre (salgaaan)."
     },
-    4: { titulo: "Día 4 🌟", mensaje: "Hoy te pienso con una sonrisa." },
-    5: { titulo: "Día 5 🎄", mensaje: "Ya falta menos para Navidad, qué lindo ir contando los días." },
-    6: { titulo: "Día 6 ❤️", mensaje: "Un pequeño detalle para recordarte lo importante que sos." },
-    7: { titulo: "Día 7 ☕", mensaje: "Ideal para un mate o un café y charlar un rato." },
-    8: { titulo: "Día 8 🎁", mensaje: "Ya vamos por el día 8, cada vez más cerca." },
+    4: { titulo: "Día 4 🌟", mensaje: "Hoy te pienso con una sonrisa, espero que vos tambien :) " },
+    5: { titulo: "Día 5 🎄", mensaje: "Ya falta menos para Navidad aaaaaaaaaaaa" },
+    6: { titulo: "Día 6 ❤️", mensaje: "Un pequeño detalle para recordarte lo importante que sos , y si me quede sin fotos que usar jajajajajja" },
+    7: { titulo: "Día 7 ☕", mensaje: "ya es 7 no? que loco ya casi cumplimos un mes y ademas creo que tu madre se estara llendo , fui a despedirla?." },
+    8: { titulo: "Día 8 🎁", mensaje: "Ya vamos por el día 8, cada vez más cercaaaaaaa ,espero que no se note que escribo esto a las 6 de la mañana." },
     9: { titulo: "Día 9 💫", mensaje: "Guardemos este día como otro lindo recuerdo." },
     10: { titulo: "Día 10 ❤️", mensaje: "Llegamos a los 10 días. ¡Qué rápido pasa!" },
     11: { titulo: "Día 11 🌸", mensaje: "Un mensaje corto para sacarte una sonrisa hoy." },
