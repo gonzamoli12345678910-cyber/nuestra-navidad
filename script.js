@@ -12,7 +12,7 @@ const sorpresas = {
     },
     2: {
         titulo: "Día 2 ✨",
-        foto: "fotos/foto2.jpg",
+        foto: "fotos/foto5.jpeg",
         mensaje: "Me encanta compartir momentos con vos y espero que sea asi para siempre papita "
     },
     3: {
@@ -35,14 +35,20 @@ const sorpresas = {
     14: { titulo: "Día 14 ❤️", mensaje: "ya me quede sin poemas de amor , pero te sigo amando y seguro cuando leas esto este por ahi en tu depa asiq te voy a dar un regalo   (cupon valido por 1 limpieza del baño)." },
     15: { titulo: "Día 15 ⭐", mensaje: "Mitad de diciembre: que tengas un día increíble bonbonn ." },
     16: { titulo: "Día 16 💌", mensaje: "Cada casilla tiene un pedacito de cariño para vos te amo papitaaa." },
-    17: { titulo: "Día 17 🎄", mensaje: "Ya se siente el espíritu navideño por todos lados y el mayor regalo que me pudo dar el mundo es conocertee ." },
+    17: { titulo: "Día 17 🎄", 
+          foto: "fotos/foto6.jpeg",
+         mensaje: "Ya se siente el espíritu navideño por todos lados y el mayor regalo que me pudo dar el mundo es conocertee ." },
     18: { titulo: "Día 18 ❤️", mensaje: "Qué lindo poder regalarte este espacio día a día." },
     19: { titulo: "Día 19 ✨", mensaje: "Faltan solo 5 días para Nochebuena." },
     20: { titulo: "Día 20 🎁", mensaje: "Entramos en la recta final hacia Navidad  ¡¡ QUE emocioooon ¡¡" },
     21: { titulo: "Día 21 💕", mensaje: "hoy nos separamos , espero que tengas un lindo dia amor y un buen viaje , que no se rompa el cole porfaaaaaa y espero que estes comoda y disfrutes con la familia." },
     22: { titulo: "Día 22 🌟", mensaje: "Nuestro primer dia tan lejos en un tiempo y ya te extrañooooo, te amo mi papita hermosa." },
     23: { titulo: "Día 23 ❤️", mensaje: "Último día antes de la sorpresa especial. " },
-    24: { titulo: "Día 24 — ¡Feliz Navidad! 🎄❤️", mensaje: "¡Llegó el día! Gracias por este año compartido. Te quiero muchísimo y muy feliz navidad para vos y toda tu familia , se que fue un año dificil pero ya caba y seguro estas en una mudasa solo espero que estes feliz y con un buuuen regalo jajaja." }
+    24: { titulo: "Día 24 — ¡Feliz Navidad! 🎄❤️", 
+          foto: "fotos/foto4.png",
+         mensaje: "¡Llegó el día! Gracias por este año compartido. Te quiero muchísimo y muy feliz navidad para vos y toda tu familia , se que fue un año dificil pero ya caba y seguro estas en una mudasa solo espero que estes feliz y con un buuuen regalo jajaja." 
+        
+        }
 };
 
 const contenedorCalendario = document.getElementById("calendario");
